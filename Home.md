@@ -20,15 +20,17 @@ For more details about eTims and Slade360:
 
 - [Slade360 Documentation](https://developers.slade360.com/docs/getting-started)
 
-## [Architectural Overview](wiki/Architecture.md)
+1. [Introduction](https://github.com/muruthigitau/test/wiki/Introduction)
+2. [Architectural Overview](https://github.com/muruthigitau/test/wiki/Architecture)
+3. [Setup & Configuration](https://github.com/muruthigitau/test/wiki/Setup Configuration)
+4. [Key Features](https://github.com/muruthigitau/test/wiki/Features)
+5. [Key DocTypes](https://github.com/muruthigitau/test/wiki/DocTypes)
+6. [Customisations](https://github.com/muruthigitau/test/wiki/Customisations)
 
-## [Setup & Configuration](wiki/Setup Configuration.md)
+For more details about eTims and Slade360:
 
-## [Key Features](wiki/Features.md)
-
-## [Key DocTypes](wiki/Doctypes.md)
-
-## [Customisations](wiki/Customisations.md)
+- [VSCU Documentation](https://www.kra.go.ke/images/publications/VSCU_Specification_Document_v2.0.pdf)
+- [Slade360 Documentation](https://developers.slade360.com/docs/getting-started)
 
 ## How to Install
 

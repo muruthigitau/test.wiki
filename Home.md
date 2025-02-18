@@ -16,21 +16,23 @@ For more details about eTims and Slade360:
 
 <a id="etims_official_documentation"></a>
 
-- [VSCU Documentation](https://www.kra.go.keimages/publications/VSCU_Specification_Document_v2.0.pdf)
+- [VSCU Documentation](https://www.kra.go.ke/images/publications/VSCU_Specification_Document_v2.0.pdf)
 
 - [Slade360 Documentation](https://developers.slade360.com/docs/getting-started)
 
-1. [Introduction](https://github.com/muruthigitau/test/wiki/Introduction)
-2. [Architectural Overview](https://github.com/muruthigitau/test/wiki/Architecture)
-3. [Setup & Configuration](https://github.com/muruthigitau/test/wiki/Setup Configuration)
-4. [Key Features](https://github.com/muruthigitau/test/wiki/Features)
-5. [Key DocTypes](https://github.com/muruthigitau/test/wiki/DocTypes)
-6. [Customisations](https://github.com/muruthigitau/test/wiki/Customisations)
+## Key Sections
 
-For more details about eTims and Slade360:
+- #### [Architectural Overview](docs/architecture.md)
 
-- [VSCU Documentation](https://www.kra.go.keimages/publications/VSCU_Specification_Document_v2.0.pdf)
-- [Slade360 Documentation](https://developers.slade360.com/docs/getting-started)
+- #### [Setup & Configuration](docs/setup_configuration.md)
+
+- #### [Key Features](docs/features.md)
+
+- #### [Key DocTypes](docs/doctypes.md)
+
+- #### [Customisations](docs/customisations.md)
+
+For a more comprehensive guide and details on the integration, visit our [Complete Guide](https://github.com/muruthigitau/test/wiki).
 
 ## How to Install
 
@@ -65,3 +67,9 @@ followed by
 <a id="frappecloud_installation"></a>
 
 Installing on [FrappeCloud](https://frappecloud.com/docs/introduction) can be achieved after setting up a Bench instance, and a site. The app can then be added using the _Add App_ button in the _App_ tab of the bench and referencing this repository by using the _Install from GitHub_ option if you are not able to search for the app.
+
+### Important Note
+
+This integration goes through an approved third party. Please contact them for installation details at: [etims@savannahinformatics.com](mailto:etims@savannahinformatics.com).
+
+For support, contact us at: [solutions@navari.co.ke](mailto:solutions@navari.co.ke) or visit [Navari](https://navari.co.ke/).

@@ -14,4 +14,4 @@
 
 Once installed and configured, ERPNext communicates with eTims servers via background jobs executed by [Redis Queue](https://redis.com/glossary/redis-queue/).
 
-[<< Previous: Home](../README.md) | [Next: Setup Configuration >>](/docs/setup_configuration.md)
+[<< Previous: Home](https://github.com/navariltd/kenya-compliance-via-slade/wiki) | [Next: Setup Configuration >>](https://github.com/navariltd/kenya-compliance-via-slade/wiki/Setup-Configuration)

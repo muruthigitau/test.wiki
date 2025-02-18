@@ -22,17 +22,17 @@ For more details about eTims and Slade360:
 
 ## Key Sections
 
-- #### [Architectural Overview](docs/architecture.md)
+- #### [Architectural Overview](https://github.com/navariltd/kenya-compliance-via-slade/wiki/Architecture)
 
-- #### [Setup & Configuration](docs/setup_configuration.md)
+- #### [Setup & Configuration](https://github.com/navariltd/kenya-compliance-via-slade/wiki/Setup-Configuration)
 
-- #### [Key Features](docs/features.md)
+- #### [Key Features](https://github.com/navariltd/kenya-compliance-via-slade/wiki/Features)
 
-- #### [Key DocTypes](docs/doctypes.md)
+- #### [Key DocTypes](https://github.com/navariltd/kenya-compliance-via-slade/wiki/Doctypes)
 
-- #### [Customisations](docs/customisations.md)
+- #### [Customisations](https://github.com/navariltd/kenya-compliance-via-slade/wiki/Customisations)
 
-For a more comprehensive guide and details on the integration, visit our [Complete Guide](https://github.com/muruthigitau/test/wiki).
+For a more comprehensive guide and details on the integration, visit our [Complete Guide](https://github.com/navariltd/kenya-compliance-via-slade/wiki).
 
 ## How to Install
 

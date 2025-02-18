@@ -11,7 +11,7 @@ The following are the key features of the application:
 
 <a id="workspace"></a>
 
-![App Workspace](/images/workspace.png)
+![App Workspace](images/workspace.png)
 
 The workspace contains shortcuts to various documents of interest concerning eTims.
 
@@ -21,7 +21,7 @@ The workspace contains shortcuts to various documents of interest concerning eTi
 
 <a id="error_logs"></a>
 
-![Example Error Log](/images/error_log.PNG)
+![Example Error Log](images/error_log.PNG)
 
 Each request is logged in the Integration Request DocType. Any response errors are logged in the Error Log doctype. Additionally, logs are written and can also be accessed through the logs folder of the bench harbouring the running instance if the records in the Error Logs/Integration Request DocTypes are cleared.
 
@@ -29,7 +29,7 @@ Each request is logged in the Integration Request DocType. Any response errors a
 
 <a id="bulk_submissions"></a>
 
-![Bulk Submission of Records](/images/bulk_submission.PNG)
+![Bulk Submission of Records](images/bulk_submission.PNG)
 
 Bulk submission of information is supported for relevant DocTypes.
 
@@ -38,7 +38,7 @@ Bulk submission of information is supported for relevant DocTypes.
 <a id="flexible_setup_and_configuration"></a>
 
 To set up the application, follow these steps:
-![Refreshing data](/images/get-codes.png)
+![Refreshing data](images/get-codes.png)
 
 1. **Create the eTims Settings**:
 

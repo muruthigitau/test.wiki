@@ -16,7 +16,7 @@ For more details about eTims and Slade360:
 
 <a id="etims_official_documentation"></a>
 
-- [VSCU Documentation](https://www.kra.go.ke/images/publications/VSCU_Specification_Document_v2.0.pdf)
+- [VSCU Documentation](https://www.kra.go.keimages/publications/VSCU_Specification_Document_v2.0.pdf)
 
 - [Slade360 Documentation](https://developers.slade360.com/docs/getting-started)
 
@@ -29,7 +29,7 @@ For more details about eTims and Slade360:
 
 For more details about eTims and Slade360:
 
-- [VSCU Documentation](https://www.kra.go.ke/images/publications/VSCU_Specification_Document_v2.0.pdf)
+- [VSCU Documentation](https://www.kra.go.keimages/publications/VSCU_Specification_Document_v2.0.pdf)
 - [Slade360 Documentation](https://developers.slade360.com/docs/getting-started)
 
 ## How to Install

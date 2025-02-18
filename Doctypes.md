@@ -20,7 +20,7 @@ This is a Single doctype with only two possible values: _Sandbox or Production_.
 
 **NOTE**: The option is applied globally to all users of the current ERPNext instance.
 
-![Current Environment Identifier](/images/current_environment_identifier.png)
+![Current Environment Identifier](images/current_environment_identifier.png)
 
 ### Environment Settings
 
@@ -28,7 +28,7 @@ This is a Single doctype with only two possible values: _Sandbox or Production_.
 
 This doctype aggregates all the settings, and credentials required for communication with the eTims Servers.
 
-![Environment Settings](/images/environment_settings.png)
+![Environment Settings](images/environment_settings.png)
 
 The fields present include:
 
@@ -44,7 +44,7 @@ The fields present include:
 
 <a id="invoice_defaults"></a>
 
-![Sales and Purchase Invoice Defaults](/images/invoice_defaults.png)
+![Sales and Purchase Invoice Defaults](images/invoice_defaults.png)
 
 The Sales and Purchase Invoice Defaults tab allows users to set default values for sales and purchase invoices. This ensures consistency and reduces the need for manual entry.
 
@@ -58,7 +58,7 @@ The Sales and Purchase Invoice Defaults tab allows users to set default values f
 
 <a id="auth_details"></a>
 
-![Authentication Details](/images/auth_details.png)
+![Authentication Details](images/auth_details.png)
 
 The Authentication Details tab includes fields for storing client secrets, keys, username, password, and token details. These fields are essential for secure communication with the eTims servers.
 
@@ -74,7 +74,7 @@ The Authentication Details tab includes fields for storing client secrets, keys,
 
 <a id="routes_reference"></a>
 
-![Routes Reference](/images/routes_reference.png)
+![Routes Reference](images/routes_reference.png)
 
 This doctype holds references to the endpoints provided by KRA for the various activities. Each endpoint has an associated last request date that is updated after each eTims response. For a comprehensive documentation on the various endpoints, see the [More Details](#etims_official_documentation) section at the beginning.
 
